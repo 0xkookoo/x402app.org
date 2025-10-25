@@ -1,0 +1,46 @@
+2025-10-25T01:56:29Z INF Starting tunnel tunnelID=d6544da5-f6ee-4221-9466-2da19df88dc2
+2025-10-25T01:56:29Z INF Version 2025.10.0 (Checksum 9771b868933057df853166e8a7f126c7ef5002e7e3f4c10f3227a5803d5dd445)
+2025-10-25T01:56:29Z INF GOOS: darwin, GOVersion: go1.25.2, GoArch: arm64
+2025-10-25T01:56:29Z INF Settings: map[cred-file:/Users/lisanaaa/.cloudflared/d6544da5-f6ee-4221-9466-2da19df88dc2.json credentials-file:/Users/lisanaaa/.cloudflared/d6544da5-f6ee-4221-9466-2da19df88dc2.json]
+2025-10-25T01:56:29Z INF cloudflared will not automatically update if installed by a package manager.
+2025-10-25T01:56:29Z INF Generated Connector ID: 80bb1c33-e6b6-4d9d-b515-c0a2a1ea1d4f
+2025-10-25T01:56:29Z INF Initial protocol quic
+2025-10-25T01:56:29Z INF ICMP proxy will use 192.168.88.6 as source for IPv4
+2025-10-25T01:56:29Z INF ICMP proxy will use fe80::1461:9c74:cdb0:b5be in zone en0 as source for IPv6
+2025-10-25T01:56:29Z INF Created ICMP proxy listening on 192.168.88.6:0
+2025-10-25T01:56:29Z INF ICMP proxy will use 192.168.88.6 as source for IPv4
+2025-10-25T01:56:29Z INF ICMP proxy will use fe80::1461:9c74:cdb0:b5be in zone en0 as source for IPv6
+2025-10-25T01:56:29Z INF Starting metrics server on 127.0.0.1:20241/metrics
+2025-10-25T01:56:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=0 event=0 ip=198.41.200.23
+2025-10-25T01:56:29Z INF Registered tunnel connection connIndex=0 connection=7c09c34f-9e2a-431e-8b80-b48d9f02c6b4 event=0 ip=198.41.200.23 location=sin15 protocol=quic
+2025-10-25T01:56:29Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=1 event=0 ip=198.41.192.107
+2025-10-25T01:56:30Z INF Registered tunnel connection connIndex=1 connection=0cef635e-18a5-44d6-a495-f15c7a313163 event=0 ip=198.41.192.107 location=sin17 protocol=quic
+2025-10-25T01:56:30Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=2 event=0 ip=198.41.192.167
+2025-10-25T01:56:31Z INF Registered tunnel connection connIndex=2 connection=a4e0a735-3c1e-4253-8ad7-be86c9554b42 event=0 ip=198.41.192.167 location=sin16 protocol=quic
+2025-10-25T01:56:31Z INF Tunnel connection curve preferences: [X25519MLKEM768 CurveP256] connIndex=3 event=0 ip=198.41.200.13
+2025-10-25T01:56:31Z INF Registered tunnel connection connIndex=3 connection=fd883fe0-abc0-4ebd-82ae-6707df405639 event=0 ip=198.41.200.13 location=sin13 protocol=quic
+2025-10-25T02:02:48Z INF Initiating graceful shutdown due to signal terminated ...
+2025-10-25T02:02:48Z ERR failed to run the datagram handler error="Application error 0x0 (remote)" connIndex=0 event=0 ip=198.41.200.23
+2025-10-25T02:02:48Z ERR failed to run the datagram handler error="Application error 0x0 (remote)" connIndex=2 event=0 ip=198.41.192.167
+2025-10-25T02:02:48Z ERR failed to run the datagram handler error="Application error 0x0 (remote)" connIndex=1 event=0 ip=198.41.192.107
+2025-10-25T02:02:48Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.200.23
+2025-10-25T02:02:48Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.167
+2025-10-25T02:02:48Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=0 event=0 ip=198.41.200.23
+2025-10-25T02:02:48Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=2 event=0 ip=198.41.192.167
+2025-10-25T02:02:48Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=1 event=0 ip=198.41.192.107
+2025-10-25T02:02:48Z INF Retrying connection in up to 1s connIndex=2 event=0 ip=198.41.192.167
+2025-10-25T02:02:48Z INF Retrying connection in up to 1s connIndex=0 event=0 ip=198.41.200.23
+2025-10-25T02:02:48Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=1 event=0 ip=198.41.192.107
+2025-10-25T02:02:48Z INF Retrying connection in up to 1s connIndex=1 event=0 ip=198.41.192.107
+2025-10-25T02:02:48Z ERR Connection terminated connIndex=2
+2025-10-25T02:02:48Z ERR Connection terminated connIndex=0
+2025-10-25T02:02:48Z ERR Connection terminated connIndex=1
+2025-10-25T02:02:48Z ERR failed to run the datagram handler error="context canceled" connIndex=3 event=0 ip=198.41.200.13
+2025-10-25T02:02:48Z ERR failed to serve tunnel connection error="accept stream listener encountered a failure while serving" connIndex=3 event=0 ip=198.41.200.13
+2025-10-25T02:02:48Z ERR Serve tunnel error error="accept stream listener encountered a failure while serving" connIndex=3 event=0 ip=198.41.200.13
+2025-10-25T02:02:48Z INF Retrying connection in up to 1s connIndex=3 event=0 ip=198.41.200.13
+2025-10-25T02:02:48Z ERR Connection terminated connIndex=3
+2025-10-25T02:02:48Z ERR no more connections active and exiting
+2025-10-25T02:02:48Z INF Tunnel server stopped
+2025-10-25T02:02:48Z INF icmp router terminated error="read udp 192.168.88.6:0: raw-read udp 192.168.88.6:0: use of closed network connection"
+2025-10-25T02:02:48Z INF Metrics server stopped

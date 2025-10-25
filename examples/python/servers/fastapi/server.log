@@ -1,0 +1,368 @@
+INFO:     Started server process [41469]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:4021 (Press CTRL+C to quit)
+🔍 Loading environment variables:
+   ADDRESS: 0x2d8aa382f14f65b905aff5ab716cfa92c34a40c3
+   CDP_API_KEY_ID: e77dc473-d157-4824-b...
+   CDP_API_KEY_SECRET: SET (88 chars)
+✅ Using Coinbase CDP Facilitator
+INFO:     220.255.81.240:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     3.236.207.226:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     3.236.207.226:0 - "GET / HTTP/1.1" 402 Payment Required
+2025-10-25 11:13:36,656 - x402.facilitator - DEBUG - Sending verify request to https://api.cdp.coinbase.com/platform/v2/x402/verify
+2025-10-25 11:13:36,656 - x402.facilitator - DEBUG - Headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJFZERTQSIsImtpZCI6ImU3N2RjNDczLWQxNTctNDgyNC1iOWQzLTMxMDhjYTQ0NjcxZSIsIm5vbmNlIjoiMjkzNTczODg3OTQwNjY0NyIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlNzdkYzQ3My1kMTU3LTQ4MjQtYjlkMy0zMTA4Y2E0NDY3MWUiLCJpc3MiOiJjZHAiLCJhdWQiOlsiY2RwX3NlcnZpY2UiXSwibmJmIjoxNzYxMzYyMDE2LCJleHAiOjE3NjEzNjIxMzYsInVyaXMiOlsiUE9TVCBhcGkuY2RwLmNvaW5iYXNlLmNvbS9wbGF0Zm9ybS92Mi94NDAyL3ZlcmlmeSJdfQ.59x1UvdGgQXdzXhQz2jKAR2TJM3r7iIocM02WuuidCc6qLxOGRhuXU50f7s9rof00LCIJMoYWc5qJNg8hKfJAg', 'Correlation-Context': 'sdk_version=1.33.1,sdk_language=python,source=x402,source_version=0.6.6'}
+2025-10-25 11:13:36,657 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:13:36,677 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x1228870e0>
+2025-10-25 11:13:36,677 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f4b00> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:13:36,692 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x1223420d0>
+2025-10-25 11:13:36,693 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:13:36,693 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:13:36,693 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:13:36,693 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:13:36,693 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+INFO:     3.236.207.226:0 - "GET /weather HTTP/1.1" 402 Payment Required
+2025-10-25 11:13:37,078 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:13:37 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=adbd9878-8605-4bd5-9085-ebb8ad3e206e; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:13:36 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=m0s7wKsiuS3_S.l1udP8N1ekZwsMazOyxKHqa6l5mNQ-1761362017-1.0.1.1-euUisUY9oZEfGzGDX5NZDlcCszWw.i.vmGxoEpwxtVDLmaVjR40K4PlJ1htJmAzQflA5yBRKmKte.LTRnwb_DSR2ywN52ozBEmz1B7oozrM; path=/; expires=Sat, 25-Oct-25 03:43:37 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=NMtmLvur5IJmswsT4knuWNzQblmD1AiDA85F0GF8WGE-1761362017092-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'4621580972263640845'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=lAJ100WW4ah4N6zu8C%2B4YjgxrebBn0fx4UsCXojPxjrdVLhz1Dt51CLWK8kk5w5NsqSZxb5vutoMtgm1FHYHDEZNYNKTz0Dw7fgQSQU86%2FxrKHu1C1r4xmzAu%2F0HY7PWOXUKQhvp"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e89fc88d5448b-SIN')])
+2025-10-25 11:13:37,079 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/verify "HTTP/1.1 200 OK"
+2025-10-25 11:13:37,080 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:13:37,080 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:13:37,080 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:13:37,080 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:13:37,080 - x402.facilitator - DEBUG - Verify response status: 200
+2025-10-25 11:13:37,081 - x402.facilitator - DEBUG - Verify response headers: Headers([('date', 'Sat, 25 Oct 2025 03:13:37 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('content-encoding', 'gzip'), ('access-control-allow-headers', 'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), ('access-control-allow-methods', 'GET,POST,DELETE,PUT'), ('access-control-allow-origin', '*'), ('access-control-allow-private-network', 'true'), ('access-control-expose-headers', ''), ('access-control-max-age', '7200'), ('cache-control', 'no-store'), ('set-cookie', 'cb_dm=adbd9878-8605-4bd5-9085-ebb8ad3e206e; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:13:36 GMT; HttpOnly; Secure'), ('set-cookie', '__cf_bm=m0s7wKsiuS3_S.l1udP8N1ekZwsMazOyxKHqa6l5mNQ-1761362017-1.0.1.1-euUisUY9oZEfGzGDX5NZDlcCszWw.i.vmGxoEpwxtVDLmaVjR40K4PlJ1htJmAzQflA5yBRKmKte.LTRnwb_DSR2ywN52ozBEmz1B7oozrM; path=/; expires=Sat, 25-Oct-25 03:43:37 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('set-cookie', '_cfuvid=NMtmLvur5IJmswsT4knuWNzQblmD1AiDA85F0GF8WGE-1761362017092-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('trace-id', '4621580972263640845'), ('x-content-type-options', 'nosniff'), ('x-dns-prefetch-control', 'off'), ('x-download-options', 'noopen'), ('x-frame-options', 'SAMEORIGIN'), ('x-xss-protection', '1; mode=block'), ('cf-cache-status', 'DYNAMIC'), ('report-to', '{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=lAJ100WW4ah4N6zu8C%2B4YjgxrebBn0fx4UsCXojPxjrdVLhz1Dt51CLWK8kk5w5NsqSZxb5vutoMtgm1FHYHDEZNYNKTz0Dw7fgQSQU86%2FxrKHu1C1r4xmzAu%2F0HY7PWOXUKQhvp"}],"group":"cf-nel","max_age":604800}'), ('nel', '{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), ('server', 'cloudflare'), ('cf-ray', '993e89fc88d5448b-SIN')])
+2025-10-25 11:13:37,081 - x402.facilitator - DEBUG - Verify response content: {"isValid":true,"payer":"0x0aE64db259de2861d10dAa7ED47C6c7c8F52aa42"}
+
+2025-10-25 11:13:37,081 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:13:37,081 - httpcore.connection - DEBUG - close.complete
+2025-10-25 11:13:37,089 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:13:37,096 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x1229242d0>
+2025-10-25 11:13:37,097 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f4680> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:13:37,111 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x1228b9e00>
+2025-10-25 11:13:37,111 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:13:37,112 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:13:37,112 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:13:37,112 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:13:37,112 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+INFO:     3.236.207.226:0 - "GET /weather HTTP/1.1" 402 Payment Required
+2025-10-25 11:13:40,633 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:13:40 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=2aad2b4e-3fb9-4085-ad85-8dc6272f7306; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:13:37 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=N6vr_V9FTiO51D75wlM8V.HHS7uoGnAb5daP75cciOM-1761362020-1.0.1.1-Gij9AFtgGmuIhqiCOnYZKxRz2UfaVWb4pVKcZC7ege_uOCAFAqHgXKtxMxV4KzeWJVfyUt_fNhwwYszemUZAdRX9K1PUDr54ToYezPxfA9o; path=/; expires=Sat, 25-Oct-25 03:43:40 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=DQF1ByS0UOZXpvuXwD9LKi8.r5oiECkYWy_XMw1Xa9Q-1761362020650-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'8912522335747992585'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=aMShyPRsehD63ai0UMGn0mSxBG1YcmHoIFQAxelB98ymorVEtn%2B%2FXeBW7Vmfw3aY4FyZtVvF2vaX190VlcZII6VANgntatQ6y%2FPwGunTJ5jLxNG7DxKJ15%2FxF79K1ibT0LTRX1%2Bb"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e89ff195fab43-SIN')])
+2025-10-25 11:13:40,634 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/settle "HTTP/1.1 200 OK"
+2025-10-25 11:13:40,635 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:13:40,635 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:13:40,636 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:13:40,636 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:13:40,636 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:13:40,636 - httpcore.connection - DEBUG - close.complete
+INFO:     220.255.81.240:0 - "GET /mint HTTP/1.1" 200 OK
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     3.235.75.225:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     3.235.75.225:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     3.235.75.225:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     3.235.75.225:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     98.93.195.207:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     98.93.195.207:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     98.93.195.207:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+2025-10-25 11:15:17,035 - x402.facilitator - DEBUG - Sending verify request to https://api.cdp.coinbase.com/platform/v2/x402/verify
+2025-10-25 11:15:17,036 - x402.facilitator - DEBUG - Headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJFZERTQSIsImtpZCI6ImU3N2RjNDczLWQxNTctNDgyNC1iOWQzLTMxMDhjYTQ0NjcxZSIsIm5vbmNlIjoiMDkyOTYxOTI5OTk0OTU0NyIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlNzdkYzQ3My1kMTU3LTQ4MjQtYjlkMy0zMTA4Y2E0NDY3MWUiLCJpc3MiOiJjZHAiLCJhdWQiOlsiY2RwX3NlcnZpY2UiXSwibmJmIjoxNzYxMzYyMTE2LCJleHAiOjE3NjEzNjIyMzYsInVyaXMiOlsiUE9TVCBhcGkuY2RwLmNvaW5iYXNlLmNvbS9wbGF0Zm9ybS92Mi94NDAyL3ZlcmlmeSJdfQ.Um0tS_HN7TVcWLPap7l_Chzs6hIMYlTRUDX5Z3fY7DF8dUvuKju6iZ2ZTYplpLPZcIiOuM2_8HhuG3hej0OGCA', 'Correlation-Context': 'sdk_version=1.33.1,sdk_language=python,source=x402,source_version=0.6.6'}
+2025-10-25 11:15:17,039 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:15:17,072 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x1228ba3f0>
+2025-10-25 11:15:17,074 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f5370> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:15:17,112 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x121faab10>
+2025-10-25 11:15:17,113 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:17,114 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:15:17,114 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:15:17,114 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:15:17,114 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+2025-10-25 11:15:17,505 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:15:17 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=96b1a0e5-021e-43e7-b881-187209db2316; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:15:17 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=GjtMxYEK_tXGOBlqv_gq50pkS5cxtJR4DoeVHBsXqq0-1761362117-1.0.1.1-2KVWFLxH5Tr6zRepzYrYDQF55LbIUmfxj4DIjEpCEZEy979h1m0NTx2OSIBSKxDycjWIr6XIGBBX2jNRBrDTwD4QvMTF_nsZrW_g0uwF6bo; path=/; expires=Sat, 25-Oct-25 03:45:17 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=eyFemYz3E0mWKUsTDx9ArEjXhTcYraPdjZQp.I.bZso-1761362117522-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'2993641849180318128'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=O5wt%2Fw0PRq3COy89w5yemq5xIv6Uvj6Ik6BVe%2FKqMzpHXUN%2BIVmw72B3t9xbPztgyfj5ZoXXYRhtXuRF%2FlwTsOBL5TD%2F%2BSRjP5kOLfZ3IV75JiDXwP3gsEl77McPW2I6ywZ95KlC"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e8c701c9c9c77-SIN')])
+2025-10-25 11:15:17,506 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/verify "HTTP/1.1 200 OK"
+2025-10-25 11:15:17,507 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:15:17,507 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:15:17,507 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:15:17,507 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:15:17,508 - x402.facilitator - DEBUG - Verify response status: 200
+2025-10-25 11:15:17,508 - x402.facilitator - DEBUG - Verify response headers: Headers([('date', 'Sat, 25 Oct 2025 03:15:17 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('content-encoding', 'gzip'), ('access-control-allow-headers', 'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), ('access-control-allow-methods', 'GET,POST,DELETE,PUT'), ('access-control-allow-origin', '*'), ('access-control-allow-private-network', 'true'), ('access-control-expose-headers', ''), ('access-control-max-age', '7200'), ('cache-control', 'no-store'), ('set-cookie', 'cb_dm=96b1a0e5-021e-43e7-b881-187209db2316; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:15:17 GMT; HttpOnly; Secure'), ('set-cookie', '__cf_bm=GjtMxYEK_tXGOBlqv_gq50pkS5cxtJR4DoeVHBsXqq0-1761362117-1.0.1.1-2KVWFLxH5Tr6zRepzYrYDQF55LbIUmfxj4DIjEpCEZEy979h1m0NTx2OSIBSKxDycjWIr6XIGBBX2jNRBrDTwD4QvMTF_nsZrW_g0uwF6bo; path=/; expires=Sat, 25-Oct-25 03:45:17 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('set-cookie', '_cfuvid=eyFemYz3E0mWKUsTDx9ArEjXhTcYraPdjZQp.I.bZso-1761362117522-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('trace-id', '2993641849180318128'), ('x-content-type-options', 'nosniff'), ('x-dns-prefetch-control', 'off'), ('x-download-options', 'noopen'), ('x-frame-options', 'SAMEORIGIN'), ('x-xss-protection', '1; mode=block'), ('cf-cache-status', 'DYNAMIC'), ('report-to', '{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=O5wt%2Fw0PRq3COy89w5yemq5xIv6Uvj6Ik6BVe%2FKqMzpHXUN%2BIVmw72B3t9xbPztgyfj5ZoXXYRhtXuRF%2FlwTsOBL5TD%2F%2BSRjP5kOLfZ3IV75JiDXwP3gsEl77McPW2I6ywZ95KlC"}],"group":"cf-nel","max_age":604800}'), ('nel', '{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), ('server', 'cloudflare'), ('cf-ray', '993e8c701c9c9c77-SIN')])
+2025-10-25 11:15:17,508 - x402.facilitator - DEBUG - Verify response content: {"isValid":true,"payer":"0x3C67EeCA9Ed3285367a184295D71c5aA2899C072"}
+
+2025-10-25 11:15:17,508 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:15:17,508 - httpcore.connection - DEBUG - close.complete
+2025-10-25 11:15:17,524 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:15:17,532 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x12287f350>
+2025-10-25 11:15:17,533 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f5400> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:15:17,544 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x12287f460>
+2025-10-25 11:15:17,544 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:17,545 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:15:17,545 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:15:17,545 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:15:17,545 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:20,084 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:15:20 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=0c476ccf-936f-40b0-a415-d7d01bfd5546; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:15:17 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=u4QsANqT5vaoN980_CeboJexZBwafjxkWF7_oGWva4s-1761362120-1.0.1.1-IL1nH5OKjlT25SkxVvT5nYjuKYHCj7wm8ncjLzcEODWnR4FBta.Bk0i4DRnjKS.zgCkeGEe2.M5zOgJO8vEhlFasAF4p88xtSUY_IMKopBk; path=/; expires=Sat, 25-Oct-25 03:45:20 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=qXgMVRY_inKlA.h9WrVvmCXWKOhDW5_XspqaGtOcg.I-1761362120099-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'2299341597453558799'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=g3mjI%2FOyzjudS%2FiOfpThX7GlAJwuwOOwouXqjFOKvGVM89wAoHFSkk2hTUJfK9NJ1pb%2BsPkKUxn8Q8jSKoe2bw9FICzsSVo60VP312qbM0TFbSAavj7KmI6L4U5shTRT0RIh12vs"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e8c72d9aaa07a-SIN')])
+2025-10-25 11:15:20,085 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/settle "HTTP/1.1 200 OK"
+2025-10-25 11:15:20,085 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:15:20,085 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:15:20,085 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:15:20,085 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:15:20,086 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:15:20,086 - httpcore.connection - DEBUG - close.complete
+INFO:     98.92.167.218:0 - "POST /mint HTTP/1.1" 200 OK
+INFO:     44.221.59.61:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     44.221.59.61:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     44.221.59.61:0 - "GET / HTTP/1.1" 402 Payment Required
+2025-10-25 11:15:33,327 - x402.facilitator - DEBUG - Sending verify request to https://api.cdp.coinbase.com/platform/v2/x402/verify
+2025-10-25 11:15:33,327 - x402.facilitator - DEBUG - Headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJFZERTQSIsImtpZCI6ImU3N2RjNDczLWQxNTctNDgyNC1iOWQzLTMxMDhjYTQ0NjcxZSIsIm5vbmNlIjoiNjY1NTY0MjQ4MzU4NTkwOCIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlNzdkYzQ3My1kMTU3LTQ4MjQtYjlkMy0zMTA4Y2E0NDY3MWUiLCJpc3MiOiJjZHAiLCJhdWQiOlsiY2RwX3NlcnZpY2UiXSwibmJmIjoxNzYxMzYyMTMzLCJleHAiOjE3NjEzNjIyNTMsInVyaXMiOlsiUE9TVCBhcGkuY2RwLmNvaW5iYXNlLmNvbS9wbGF0Zm9ybS92Mi94NDAyL3ZlcmlmeSJdfQ.gUeI3WcYPumkzBxCc5SyrbEf2_7goElAucNn8TBEINblPhorhk_tn0wzmCGiQUFvBAa40N0MZz5j0V4kJtuLAQ', 'Correlation-Context': 'sdk_version=1.33.1,sdk_language=python,source=x402,source_version=0.6.6'}
+2025-10-25 11:15:33,328 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:15:33,335 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x122350350>
+2025-10-25 11:15:33,335 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f5400> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:15:33,345 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x121fb6050>
+2025-10-25 11:15:33,346 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:33,346 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:15:33,346 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:15:33,346 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:15:33,346 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:33,733 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:15:33 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=ccc719ce-f7bb-44b2-b3a2-a9e7808ab924; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:15:33 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=wk1nlpzuH_5O2zUOhOQgwdisIJUp.x.R0y72NtKaJww-1761362133-1.0.1.1-Yb93yH9RW1yqeMr8a3DQhmYS_QwYBAjaOPnrTMzPexvs5mJd7xhuyn9mMwJokDFeIdXN.0NK_.YHjc7c2GIsKMB_BUGQpqcfJZ2NIh0Wm2Y; path=/; expires=Sat, 25-Oct-25 03:45:33 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=1zSmVWKRZcLoFwyydobk7M90X3QZVgYC7ukEZsAP8Qs-1761362133750-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'7758465352239132614'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=cwDEA6JBRGVV1upGi7kd2aF%2FPGgnKJVZgE2CgmdTEXre4WnSyxpfHf6IPijdfjbD1svesrYpZxIzs9w%2BymknqmKyD8ai%2FlLcVQGNZArUffBVbw27yvrVx%2FsVjTumutRjayhTuQlF"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e8cd59d84a2f1-SIN')])
+2025-10-25 11:15:33,734 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/verify "HTTP/1.1 200 OK"
+2025-10-25 11:15:33,735 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:15:33,735 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:15:33,736 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:15:33,736 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:15:33,736 - x402.facilitator - DEBUG - Verify response status: 200
+2025-10-25 11:15:33,737 - x402.facilitator - DEBUG - Verify response headers: Headers([('date', 'Sat, 25 Oct 2025 03:15:33 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('content-encoding', 'gzip'), ('access-control-allow-headers', 'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), ('access-control-allow-methods', 'GET,POST,DELETE,PUT'), ('access-control-allow-origin', '*'), ('access-control-allow-private-network', 'true'), ('access-control-expose-headers', ''), ('access-control-max-age', '7200'), ('cache-control', 'no-store'), ('set-cookie', 'cb_dm=ccc719ce-f7bb-44b2-b3a2-a9e7808ab924; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:15:33 GMT; HttpOnly; Secure'), ('set-cookie', '__cf_bm=wk1nlpzuH_5O2zUOhOQgwdisIJUp.x.R0y72NtKaJww-1761362133-1.0.1.1-Yb93yH9RW1yqeMr8a3DQhmYS_QwYBAjaOPnrTMzPexvs5mJd7xhuyn9mMwJokDFeIdXN.0NK_.YHjc7c2GIsKMB_BUGQpqcfJZ2NIh0Wm2Y; path=/; expires=Sat, 25-Oct-25 03:45:33 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('set-cookie', '_cfuvid=1zSmVWKRZcLoFwyydobk7M90X3QZVgYC7ukEZsAP8Qs-1761362133750-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('trace-id', '7758465352239132614'), ('x-content-type-options', 'nosniff'), ('x-dns-prefetch-control', 'off'), ('x-download-options', 'noopen'), ('x-frame-options', 'SAMEORIGIN'), ('x-xss-protection', '1; mode=block'), ('cf-cache-status', 'DYNAMIC'), ('report-to', '{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=cwDEA6JBRGVV1upGi7kd2aF%2FPGgnKJVZgE2CgmdTEXre4WnSyxpfHf6IPijdfjbD1svesrYpZxIzs9w%2BymknqmKyD8ai%2FlLcVQGNZArUffBVbw27yvrVx%2FsVjTumutRjayhTuQlF"}],"group":"cf-nel","max_age":604800}'), ('nel', '{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), ('server', 'cloudflare'), ('cf-ray', '993e8cd59d84a2f1-SIN')])
+2025-10-25 11:15:33,737 - x402.facilitator - DEBUG - Verify response content: {"isValid":true,"payer":"0x3C67EeCA9Ed3285367a184295D71c5aA2899C072"}
+
+2025-10-25 11:15:33,738 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:15:33,738 - httpcore.connection - DEBUG - close.complete
+2025-10-25 11:15:33,748 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:15:33,757 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x122912210>
+2025-10-25 11:15:33,757 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f5490> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:15:33,768 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x122912a80>
+2025-10-25 11:15:33,768 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:33,768 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:15:33,768 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:15:33,768 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:15:33,768 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-25 11:15:36,264 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:15:36 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=7d569168-dcce-43cc-b9c4-39a242c74d3f; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:15:33 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=3G0UewYC99LX3fvmhXHdDu6_lm13pG00luoXHjypo4g-1761362136-1.0.1.1-7GhLqssTxeBhbR66cbxCbigi4oA6UFBoTIoeHGUJ1AhALIidH6Wd_dU_2M9FXlUnAtiiuIOmDiu3HTwHE3GcSjt8d28XghI6T2_jDPd0WsQ; path=/; expires=Sat, 25-Oct-25 03:45:36 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=JCmX4DRb0U_LYYbPAj5ZMMjPlIFtvs_KCot5jNsjQUk-1761362136278-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'3369736250337737507'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=ODVns5IKntDggm8Yt9DvRfLI8ePTM7mP7yCDEmAwmuMTqTxjr64c%2FJHg2fpTWXH1rvsq19BLUxV7ZWo7DypCSH1eezkHLj4v3rQn3%2FClJZsbVVxTqUseS%2FhWLjxd1u5Ih5ELWQZY"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e8cd83d7bf879-SIN')])
+2025-10-25 11:15:36,269 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/settle "HTTP/1.1 200 OK"
+2025-10-25 11:15:36,270 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:15:36,271 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:15:36,271 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:15:36,271 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:15:36,273 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:15:36,273 - httpcore.connection - DEBUG - close.complete
+INFO:     34.232.64.63:0 - "POST /mint HTTP/1.1" 200 OK
+INFO:     44.200.193.203:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     44.200.193.203:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     44.200.193.203:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     44.200.193.203:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     98.80.178.231:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     98.80.178.231:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     98.80.178.231:0 - "GET / HTTP/1.1" 402 Payment Required
+2025-10-25 11:16:25,912 - x402.facilitator - DEBUG - Sending verify request to https://api.cdp.coinbase.com/platform/v2/x402/verify
+2025-10-25 11:16:25,912 - x402.facilitator - DEBUG - Headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer eyJhbGciOiJFZERTQSIsImtpZCI6ImU3N2RjNDczLWQxNTctNDgyNC1iOWQzLTMxMDhjYTQ0NjcxZSIsIm5vbmNlIjoiMjk5NDMwOTIyNDI0MjQ2OSIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJlNzdkYzQ3My1kMTU3LTQ4MjQtYjlkMy0zMTA4Y2E0NDY3MWUiLCJpc3MiOiJjZHAiLCJhdWQiOlsiY2RwX3NlcnZpY2UiXSwibmJmIjoxNzYxMzYyMTg1LCJleHAiOjE3NjEzNjIzMDUsInVyaXMiOlsiUE9TVCBhcGkuY2RwLmNvaW5iYXNlLmNvbS9wbGF0Zm9ybS92Mi94NDAyL3ZlcmlmeSJdfQ.LbW0mXU_C1CNSgzbxLHvlawCfYcJBZXIgoPgs3Hf5ofDDzWpx_IVhRHQeDsUdY4uqm5LErzTUt_NNYKVjjzoBw', 'Correlation-Context': 'sdk_version=1.33.1,sdk_language=python,source=x402,source_version=0.6.6'}
+2025-10-25 11:16:25,913 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:16:25,923 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x122944670>
+2025-10-25 11:16:25,923 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f4c20> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:16:25,936 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x12290d9b0>
+2025-10-25 11:16:25,937 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:16:25,937 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:16:25,937 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:16:25,938 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:16:25,938 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-25 11:16:26,314 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:16:26 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=127b49f2-2be4-46a3-a0c0-ae9745df62de; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:16:26 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=ZV0flpqcE2N1UFoIBZSldsnN4oQcAzYR8Ny8DzHGAeI-1761362186-1.0.1.1-KK9.rnriUhH0vTbACWhVt2Wkj9OnOUm6OCk6uR38qgcoDjgGnTalXmKsJzmljjTtHPJ1EkzpSNJOt0jpxY5SMXJzlxzKYjiM.Up.SnAE72I; path=/; expires=Sat, 25-Oct-25 03:46:26 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=fFP9_AfAFn4vInqtjibN0umUVL_rR8sk7OpHaDOO0TQ-1761362186324-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'7485527660288410260'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=CezbBnUMulcRp8%2BK3H1bsmC%2BWcKtYuz%2BdqtrjhPINkT1Mi98ibzbJBO8zQGjqJcaFC6NUhM7UgzCgBjMW%2BHdFgmG0arRgpW%2FfIb9whIS3AeCY1aFQdX5YBLQM0fB6BabMaVqBXa4"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e8e1e4eec6047-SIN')])
+2025-10-25 11:16:26,315 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/verify "HTTP/1.1 200 OK"
+2025-10-25 11:16:26,315 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:16:26,315 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:16:26,315 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:16:26,315 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:16:26,315 - x402.facilitator - DEBUG - Verify response status: 200
+2025-10-25 11:16:26,316 - x402.facilitator - DEBUG - Verify response headers: Headers([('date', 'Sat, 25 Oct 2025 03:16:26 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('content-encoding', 'gzip'), ('access-control-allow-headers', 'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), ('access-control-allow-methods', 'GET,POST,DELETE,PUT'), ('access-control-allow-origin', '*'), ('access-control-allow-private-network', 'true'), ('access-control-expose-headers', ''), ('access-control-max-age', '7200'), ('cache-control', 'no-store'), ('set-cookie', 'cb_dm=127b49f2-2be4-46a3-a0c0-ae9745df62de; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:16:26 GMT; HttpOnly; Secure'), ('set-cookie', '__cf_bm=ZV0flpqcE2N1UFoIBZSldsnN4oQcAzYR8Ny8DzHGAeI-1761362186-1.0.1.1-KK9.rnriUhH0vTbACWhVt2Wkj9OnOUm6OCk6uR38qgcoDjgGnTalXmKsJzmljjTtHPJ1EkzpSNJOt0jpxY5SMXJzlxzKYjiM.Up.SnAE72I; path=/; expires=Sat, 25-Oct-25 03:46:26 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('set-cookie', '_cfuvid=fFP9_AfAFn4vInqtjibN0umUVL_rR8sk7OpHaDOO0TQ-1761362186324-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('trace-id', '7485527660288410260'), ('x-content-type-options', 'nosniff'), ('x-dns-prefetch-control', 'off'), ('x-download-options', 'noopen'), ('x-frame-options', 'SAMEORIGIN'), ('x-xss-protection', '1; mode=block'), ('cf-cache-status', 'DYNAMIC'), ('report-to', '{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=CezbBnUMulcRp8%2BK3H1bsmC%2BWcKtYuz%2BdqtrjhPINkT1Mi98ibzbJBO8zQGjqJcaFC6NUhM7UgzCgBjMW%2BHdFgmG0arRgpW%2FfIb9whIS3AeCY1aFQdX5YBLQM0fB6BabMaVqBXa4"}],"group":"cf-nel","max_age":604800}'), ('nel', '{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), ('server', 'cloudflare'), ('cf-ray', '993e8e1e4eec6047-SIN')])
+2025-10-25 11:16:26,316 - x402.facilitator - DEBUG - Verify response content: {"isValid":true,"payer":"0x3C67EeCA9Ed3285367a184295D71c5aA2899C072"}
+
+2025-10-25 11:16:26,316 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:16:26,316 - httpcore.connection - DEBUG - close.complete
+2025-10-25 11:16:26,330 - httpcore.connection - DEBUG - connect_tcp.started host='api.cdp.coinbase.com' port=443 local_address=None timeout=5.0 socket_options=None
+2025-10-25 11:16:26,339 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x122905230>
+2025-10-25 11:16:26,340 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x1228f4cb0> server_hostname='api.cdp.coinbase.com' timeout=5.0
+2025-10-25 11:16:26,352 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x12287b350>
+2025-10-25 11:16:26,352 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-10-25 11:16:26,352 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-10-25 11:16:26,352 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-10-25 11:16:26,352 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-10-25 11:16:26,352 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-10-25 11:16:27,826 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Sat, 25 Oct 2025 03:16:27 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'Content-Encoding', b'gzip'), (b'access-control-allow-headers', b'Authorization, Content-Type, Accept, Second-Factor-Proof-Token, Client-Id, Access-Token, X-Cb-Project-Name, X-Cb-Is-Logged-In, X-Cb-Platform, X-Cb-Session-Uuid, X-Cb-Pagekey, X-Cb-UJS, Fingerprint-Tokens, X-Cb-Device-Id, X-Cb-Version-Name'), (b'access-control-allow-methods', b'GET,POST,DELETE,PUT'), (b'access-control-allow-origin', b'*'), (b'access-control-allow-private-network', b'true'), (b'access-control-expose-headers', b''), (b'access-control-max-age', b'7200'), (b'Cache-Control', b'no-store'), (b'Set-Cookie', b'cb_dm=05d63cd5-c9b7-46df-8c1c-b56588f64c75; Path=/; Domain=coinbase.com; Expires=Thu, 25 Oct 2035 03:16:26 GMT; HttpOnly; Secure'), (b'Set-Cookie', b'__cf_bm=dwmyzntKJrNzmlHSf6sEsPtfki5KuMtcqt8cNuKFXd4-1761362187-1.0.1.1-yJkxIX_5po117guYdSbfgqUYXUnXqvHCDTPbks8waNMrmNL5yd1B9CiDxFwOuRDVXkI8zsocMDuG42lgLvIL1IbSfQgNwFo9t09AGq8aZZ0; path=/; expires=Sat, 25-Oct-25 03:46:27 GMT; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'Set-Cookie', b'_cfuvid=du35wEZWRAS7uKwxaw8G39t6jyHBIHGEmuRaBM_MPpI-1761362187842-0.0.1.1-604800000; path=/; domain=.coinbase.com; HttpOnly; Secure; SameSite=None'), (b'strict-transport-security', b'max-age=31536000; includeSubDomains; preload'), (b'trace-id', b'8747212153510691992'), (b'x-content-type-options', b'nosniff'), (b'x-dns-prefetch-control', b'off'), (b'x-download-options', b'noopen'), (b'x-frame-options', b'SAMEORIGIN'), (b'x-xss-protection', b'1; mode=block'), (b'cf-cache-status', b'DYNAMIC'), (b'Report-To', b'{"endpoints":[{"url":"https:\\/\\/a.nel.cloudflare.com\\/report\\/v4?s=QPKlBfT1CaG6YWvjbbDShaA30Yh3Sau0HdyKV1cj5Y7wr6lUmyeEX%2B1a2lkUS6u5tFpw8e%2F4UdvoOtoM4VpFERnvVntbmKcONKP8nKx7gf3RbUvSXtbm1%2Bac0yw%2BL3FTRwwAbTJp"}],"group":"cf-nel","max_age":604800}'), (b'NEL', b'{"success_fraction":0.01,"report_to":"cf-nel","max_age":604800}'), (b'Server', b'cloudflare'), (b'CF-RAY', b'993e8e20dbf2fd07-SIN')])
+2025-10-25 11:16:27,827 - httpx - INFO - HTTP Request: POST https://api.cdp.coinbase.com/platform/v2/x402/settle "HTTP/1.1 200 OK"
+2025-10-25 11:16:27,828 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-10-25 11:16:27,828 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-10-25 11:16:27,828 - httpcore.http11 - DEBUG - response_closed.started
+2025-10-25 11:16:27,829 - httpcore.http11 - DEBUG - response_closed.complete
+2025-10-25 11:16:27,830 - httpcore.connection - DEBUG - close.started
+2025-10-25 11:16:27,830 - httpcore.connection - DEBUG - close.complete
+INFO:     204.236.243.28:0 - "POST /mint HTTP/1.1" 200 OK
+INFO:     3.80.48.8:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     54.91.98.2:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     54.91.98.2:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     54.91.98.2:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     54.91.98.2:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     54.159.132.131:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     44.213.59.118:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     44.213.59.118:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     44.213.59.118:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     44.213.59.118:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     18.210.22.23:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     18.210.22.23:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     18.210.22.23:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     18.210.22.23:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     18.207.252.179:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     18.207.252.179:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     18.207.252.179:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     18.207.252.179:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     54.159.132.131:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     18.205.60.230:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     18.205.60.230:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     18.205.60.230:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     18.205.60.230:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     13.217.232.23:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     52.55.68.28:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     52.55.68.28:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     52.55.68.28:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     52.55.68.28:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.69:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     3.80.48.8:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     54.159.132.131:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     34.224.25.9:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     34.224.25.9:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     34.224.25.9:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     34.224.25.9:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     54.88.228.191:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     54.88.228.191:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     54.88.228.191:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     54.88.228.191:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     44.192.14.136:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     44.192.14.136:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     44.192.14.136:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     44.192.14.136:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /mint HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST / HTTP/1.1" 402 Payment Required
+INFO:     5.60.65.64:0 - "POST /weather HTTP/1.1" 402 Payment Required
+INFO:     98.92.84.142:0 - "GET /mint HTTP/1.1" 402 Payment Required
+INFO:     98.92.84.142:0 - "GET / HTTP/1.1" 402 Payment Required
+INFO:     98.92.84.142:0 - "GET /weather HTTP/1.1" 402 Payment Required
+INFO:     98.92.84.142:0 - "GET /weather HTTP/1.1" 402 Payment Required
