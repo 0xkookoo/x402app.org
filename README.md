@@ -1,42 +1,98 @@
 # x402 payments protocol
 
+> "1 line of code to accept digital dollars. No fee, 2 second settlement, $0.001 minimum payment."
 
-```
-# fill in ./examples/python/servers/fastapi/.env
-# need to set coinbase CDP apikey from https://portal.cdp.coinbase.com/projects/overview
+## Quick Start
 
-# fill in ./examples/python/clients/httpx/.env
+### Python FastAPI + HTTPX Example
 
-# start server
-ps aux | grep "python main.py" | grep -v grep | awk '{print $2}' | xargs kill 2>/dev/null && sleep 2 && cd ./examples/python/servers/fastapi && rm -f server.log && nohup uv run python main.py > server.log 2>&1 &
+#### Prerequisites
+- Python with `uv` package manager
+- Coinbase CDP API key from [Coinbase Developer Platform](https://portal.cdp.coinbase.com/projects/overview)
 
-# test client send usdc
-sleep 3 && cd ./examples/python/clients/httpx && uv run python main.py 2>&1 | tail -3
-```
+#### Setup
 
-```
+1. **Configure the FastAPI server**
+   ```bash
+   # Create and edit the server environment file
+   nano ./examples/python/servers/fastapi/.env
+   ```
+   Add your Coinbase CDP API key to the `.env` file.
+
+2. **Configure the HTTPX client**
+   ```bash
+   # Create and edit the client environment file
+   nano ./examples/python/clients/httpx/.env
+   ```
+   Add your client configuration to the `.env` file.
+
+#### Running
+
+1. **Start the FastAPI server**
+   ```bash
+   # Stop any existing server instances
+   ps aux | grep "python main.py" | grep -v grep | awk '{print $2}' | xargs kill 2>/dev/null
+   
+   # Wait for processes to terminate
+   sleep 2
+   
+   # Start the server in the background
+   cd ./examples/python/servers/fastapi && \
+   rm -f server.log && \
+   nohup uv run python main.py > server.log 2>&1 &
+   ```
+
+2. **Test with the HTTPX client**
+   ```bash
+   # Wait for server to be ready, then send a test payment
+   sleep 3 && \
+   cd ./examples/python/clients/httpx && \
+   uv run python main.py 2>&1 | tail -3
+   ```
+
+#### Quick One-Liner (from project root)
+   ```bash
+   ps aux | grep "python main.py" | grep -v grep | awk '{print $2}' | xargs kill 2>/dev/null && sleep 2 && cd ./examples/python/servers/fastapi && rm -f server.log && nohup uv run python main.py > server.log 2>&1 & sleep 3 && cd ../../../clients/httpx && uv run python main.py 2>&1 | tail -3
+   ```
+
+---
+
+### Cloudflare Tunnel Management (Optional)
+
+If you're using Cloudflare tunnels to expose your server:
+
+#### Service Control
+```bash
+# Start the Cloudflare tunnel service
 sudo launchctl start com.cloudflare.cloudflared
 
+# Stop the Cloudflare tunnel service
 sudo launchctl stop com.cloudflare.cloudflared
 
-sudo cloudflared service uninstall
+# Restart the service
+sudo launchctl stop com.cloudflare.cloudflared
+sudo launchctl start com.cloudflare.cloudflared
 
+# Uninstall the service
+sudo cloudflared service uninstall
+```
+
+#### Monitoring & Debugging
+```bash
+# Check if the service is running
 sudo launchctl list | grep cloudflared
 
-
+# Check the cloudflared process
 ps aux | grep cloudflared
 
+# Get tunnel information
 cloudflared tunnel info x402-server
 
-sudo launchctl stop com.cloudflare.cloudflared
-sudo launchctl start com.cloudflare.cloudflared
-
+# View live logs
 tail -f /Library/Logs/com.cloudflare.cloudflared.out.log
-
-
 ```
 
-> "1 line of code to accept digital dollars. No fee, 2 second settlement, $0.001 minimum payment."
+---
 
 ```typescript
 app.use(
